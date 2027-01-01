@@ -1,0 +1,12 @@
+"$schema" = "https://open-api.netlify.com/netlify.schema.json"
+
+# Plain static site: no framework, no dependencies, nothing to compile.
+# The files at the repository root are published as they are, so there is no build command.
+[build]
+  publish = "."
+
+# The page is shivan.html and there is no index.html, so serve it at the home URL.
+[[redirects]]
+  from = "/"
+  to = "/shivan.html"
+  status = 200
