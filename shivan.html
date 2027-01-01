@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="ku">
+<head>
+<meta charset="UTF-8">
+<title>فەرهەنگ تورکی - کوردی</title>
+
+<style>
+body{
+    font-family: Arial, sans-serif;
+    direction: rtl;
+    background: linear-gradient(120deg,#dff9fb,#f6e58d);
+}
+
+h2{
+    text-align:center;
+    color:#0066cc;
+}
+
+.search-box{
+    text-align:center;
+    margin:20px;
+}
+
+#search{
+    width:350px;
+    padding:12px;
+    font-size:18px;
+    border:2px solid #008cba;
+    border-radius:20px;
+    outline:none;
+}
+
+table{
+    width:80%;
+    margin:auto;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 5px 15px #999;
+}
+
+th{
+    background:#008cba;
+    color:white;
+}
+
+td, th{
+    padding:12px;
+    border:1px solid #ccc;
+    text-align:center;
+    font-size:18px;
+}
+
+tr:hover{
+    background:#dff9fb;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<h2>فەرهەنگ تورکی - کوردی</h2>
+
+<div class="search-box">
+<input type="text" id="search" onkeyup="searchWord()" placeholder="وشە بنووسە بۆ گەڕان...">
+</div>
+
+
+<table id="words">
+
+<tr>
+<th>وشەی تورکی</th>
+<th>مانای کوردی</th>
+</tr>
+
+<tr><td>Merhaba</td><td>سڵاو</td></tr>
+<tr><td>Gül</td><td>گوڵ</td></tr>
+<tr><td>Çiçek</td><td>گوڵ / ڕووەک</td></tr>
+<tr><td>Su</td><td>ئاو</td></tr>
+<tr><td>Ev</td><td>ماڵ</td></tr>
+<tr><td>Kitap</td><td>کتێب</td></tr>
+<tr><td>Kalem</td><td>قەڵەم</td></tr>
+<tr><td>Arkadaş</td><td>هاوڕێ</td></tr>
+<tr><td>Yağmur</td><td>باران</td></tr>
+<tr><td>Güneş</td><td>خۆر</td></tr>
+<tr><td>Ay</td><td>مانگ</td></tr>
+<tr><td>Yıldız</td><td>ئەستێرە</td></tr>
+<tr><td>Çay</td><td>چا</td></tr>
+<tr><td>Ekmek</td><td>نان</td></tr>
+<tr><td>Anne</td><td>دایک</td></tr>
+<tr><td>Baba</td><td>باوک</td></tr>
+<tr><td>Okul</td><td>قوتابخانە</td></tr>
+<tr><td>Öğretmen</td><td>مامۆستا</td></tr>
+<tr><td>Bugün</td><td>ئەمڕۆ</td></tr>
+<tr><td>Güle güle</td><td>خواحافیز (بۆ کەسێک کە دەڕوات)</td></tr>
+<tr><td>Hoş geldin</td><td>بەخێربێیت</td></tr>
+<tr><td>Hoşça kal</td><td>بەخێر بێیت / خواحافیز</td></tr>
+<tr><td>Nasılsın?</td><td>چۆنی؟</td></tr>
+<tr><td>İyiyim</td><td>باشم</td></tr>
+<tr><td>Adın ne?</td><td>ناوت چییە؟</td></tr>
+<tr><td>Benim adım...</td><td>ناوی من...</td></tr>
+<tr><td>Kaç yaşındasın?</td><td>چەند ساڵتە؟</td></tr>
+<tr><td>Sevmek</td><td>خۆشویستن</td></tr>
+<tr><td>Bilmek</td><td>زانین</td></tr>
+
+<tr><td>Bugün</td><td>ئەمڕۆ</td></tr>
+<tr><td>Yarın</td><td>سبەی</td></tr>
+<tr><td>Gece</td><td>شەو</td></tr>
+<tr><td>Sabah</td><td>بەیانی</td></tr>
+<tr><td>Akşam</td><td>ئێوارە</td></tr>
+
+<tr><td>Sokak</td><td>شەقام</td></tr>
+<tr><td>Şehir</td><td>شار</td></tr>
+<tr><td>Yol</td><td>ڕێگا</td></tr>
+<tr><td>Araba</td><td>ئۆتۆمبێل</td></tr>
+<tr><td>Otobüs</td><td>پاس</td></tr>
+
+<tr><td>Para</td><td>پارە</td></tr>
+<tr><td>Market</td><td>بازاڕ</td></tr>
+<tr><td>Fiyat</td><td>نرخ</td></tr>
+<tr><td>Pahalı</td><td>گران</td></tr>
+<tr><td>Ucuz</td><td>هەرزان</td></tr>
+
+<tr><td>El</td><td>دەست</td></tr>
+<tr><td>Ayak</td><td>پێ</td></tr>
+<tr><td>Göz</td><td>چاو</td></tr>
+<tr><td>Burun</td><td>لووت</td></tr>
+<tr><td>Ağız</td><td>دەم</td></tr>
+</table>
+
+
+<script>
+
+function searchWord(){
+
+    let input = document.getElementById("search");
+    let filter = input.value.toLowerCase();
+
+    let table = document.getElementById("words");
+    let rows = table.getElementsByTagName("tr");
+
+
+    for(let i=1; i<rows.length; i++){
+
+        let word = rows[i].innerText.toLowerCase();
+
+        if(word.includes(filter)){
+            rows[i].style.display="";
+        }
+        else{
+            rows[i].style.display="none";
+        }
+
+    }
+}
+
+</script>
+
+
+</body>
+</html>

@@ -1,0 +1,73 @@
+body{
+    font-family: "Arial", sans-serif;
+    direction: rtl;
+    background: linear-gradient(120deg,#dff9fb,#f6e58d);
+    color:#333;
+}
+
+/* سەردێڕ */
+h2{
+    color:#0066cc;
+    text-shadow:2px 2px 4px #aaa;
+}
+
+/* خانەی گەڕان */
+input{
+    width:350px;
+    padding:12px;
+    border:2px solid #008cba;
+    border-radius:20px;
+    font-size:18px;
+    outline:none;
+}
+
+input:focus{
+    background:#eafaff;
+    border-color:#00a8ff;
+}
+
+/* خشتە */
+table{
+    width:80%;
+    margin:30px auto;
+    border-collapse:collapse;
+    background:white;
+    box-shadow:0 5px 15px rgba(0,0,0,0.2);
+    border-radius:10px;
+    overflow:hidden;
+}
+
+th{
+    background:#008cba;
+    color:white;
+    font-size:20px;
+}
+
+td{
+    font-size:18px;
+}
+
+/* کاتێک موس لەسەر وشەکەیە */
+tr:hover{
+    background:#dff9fb;
+    transform:scale(1.02);
+    transition:0.3s;
+}
+
+/* خانەکان */
+td,th{
+    padding:15px;
+    border-bottom:1px solid #ddd;
+}
+.search-box{
+    text-align:center;
+    margin:20px;
+}
+
+#search{
+    width:300px;
+    padding:12px;
+    font-size:18px;
+    border:2px solid #008cba;
+    border-radius:20px;
+}
